@@ -26,6 +26,26 @@ Imagina que, a través de alguna vulnerabilidad de las que hemos visto ya en cla
 
 Imagina que hemos encontrado la máquina **server**, con IP **192.168.57.30** y buscamos una manera cómoda de ponerla a prueba desde nuestro PC que se encuentra fuera de la red.
 
+## Desplegar el laboratorio
+Necesitamos vagrant y virtualbox instalado. Una vez lo tengas:
+1. Haz `clone` del repositorio:
+```bash
+git clone https://github.com/pes130/explicacion-chisel.git
+```
+2. Entra al directorio:
+```bash
+cd explicacion-chisel
+```
+3. Despliégalo con vagrant:
+```bash
+vagrant up
+```
+
+Una vez que termines, destruye el laboratorio con:
+```bash
+vagrant destroy -f
+```
+
 -----
 
 ## 1\. Modo puerto a puerto
